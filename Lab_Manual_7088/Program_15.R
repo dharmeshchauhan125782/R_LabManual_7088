@@ -1,0 +1,10 @@
+student<-data.frame(
+  stud_id=c(1,2,3,4),
+  stud_name=c("Dharmesh","Vaibhav","Harshit","Parimal"),
+  email_id=c("dharmesh18@gmail,com","vaibhav@45gmail.com",
+             "harshit@6gmail,com","parimal333@gmail.com"),
+  moblie_no=c("9234567898","9874561236","8745691235","7894561236")
+)
+student
+summary(student)
+str(student)

@@ -1,0 +1,8 @@
+height <- c(160,165,160,165,170,175)
+weight <- c(50,55,60,65,70,75)
+par(mfrow = c(1,3))
+plot(height, weight, main = "Solid Points", pch = 16, col = "blue")
+plot(height, weight, main = "Large Triangle Points", pch = 17, col = "red", cex = 1.5)
+plot(height, weight, main = "Open Circles", pch = 1, col = "darkgreen")
+grid()
+par(mfrow = c(1,1))

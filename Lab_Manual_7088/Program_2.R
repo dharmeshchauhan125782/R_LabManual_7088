@@ -1,0 +1,6 @@
+seq(1,20,by=3)
+numbers<-c(12,45,7,89,30)
+min(numbers)
+max(numbers)
+assign("value",50)
+print(value)
